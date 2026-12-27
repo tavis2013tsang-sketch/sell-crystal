@@ -1,0 +1,15 @@
+{
+  "name": "玷污谱 · 旧铺一日",
+  "short_name": "玷污谱",
+  "description": "英伦旧铺 · 赌石议价 · 订单与雨声的 ASMR 经营小游戏",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e1319",
+  "theme_color": "#0e1319",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

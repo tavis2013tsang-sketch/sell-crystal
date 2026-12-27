@@ -1,0 +1,19 @@
+玷污谱 · 静态网站部署说明
+
+1. 解压后把全部文件放在站点同一目录（根目录或任意静态目录），不要只传 index.html。
+2. 纯静态：无需构建、无需后端、无外部 CDN / 字体 / 图片 / 音频依赖。
+   图标与 manifest 为本地相对引用；只传 index.html 也能玩，但"添加到主屏幕"会拿不到图标。
+3. 添加到主画面（手机 / iPad）：
+   - iOS Safari：分享 → 添加到主屏幕，使用 apple-touch-icon.png
+   - Android Chrome：菜单 → 安装应用 / 添加到主屏幕，使用 manifest.webmanifest
+   安装后以 standalone 竖屏全屏打开，无地址栏。
+4. 常见托管：GitHub Pages、Netlify、Vercel、Cloudflare Pages、对象存储静态网站、Nginx 均可。
+5. 浏览器音频策略：首次点击屏幕后才会出声（中雨、铃铛、ASMR 音效），属正常现象。
+6. 文件清单：
+   index.html            游戏本体（单文件全内联，含内嵌 favicon）
+   icon-192.png          PWA 图标 192
+   icon-512.png          PWA 图标 512 / maskable
+   apple-touch-icon.png  iOS 主屏幕图标 180
+   manifest.webmanifest  PWA 清单
+   （图标为单颗明亮式切割钻石，小尺寸下不加窗/雨/铃等装饰）
+7. 未附 sw.js：避免缓存旧版导致更新不生效；需要完全离线安装可再补。
